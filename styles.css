@@ -29,6 +29,21 @@
     box-sizing: border-box
 }
 
+/* Refined BIONTIX page loader, shown on every full page visit and refresh. */
+.page-loader{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:radial-gradient(ellipse at center,#214e56 0%,#102f36 72%);color:#f8f4e9;transition:opacity .65s ease,visibility .65s ease}
+.page-loader.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
+.loader-card{width:min(88vw,360px);text-align:center;padding:42px 30px}
+.loader-emblem{width:112px;height:112px;margin:0 auto 23px;border:1px solid rgba(214,180,92,.75);border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 8px rgba(214,180,92,.08),0 12px 40px rgba(0,0,0,.18);animation:loader-breathe 2s ease-in-out infinite}
+.loader-emblem img{width:76px;height:76px;object-fit:contain;border-radius:50%}
+.loader-rule{display:block;width:54px;height:1px;background:#d6b45c;margin:0 auto 15px}
+.loader-card p{font-size:13px;letter-spacing:.25em;margin:0 0 4px;font-weight:500}
+.loader-card small{font-size:9px;letter-spacing:.3em;color:#d6b45c}
+.loader-track{height:2px;background:rgba(255,255,255,.16);margin:26px auto 0;width:150px;overflow:hidden}
+.loader-track span{display:block;width:45%;height:100%;background:#d6b45c;animation:loader-progress 1.3s ease-in-out infinite}
+@keyframes loader-breathe{50%{transform:scale(1.04);box-shadow:0 0 0 12px rgba(214,180,92,.04),0 12px 40px rgba(0,0,0,.18)}}
+@keyframes loader-progress{0%{transform:translateX(-110%)}100%{transform:translateX(240%)}}
+@media(prefers-reduced-motion:reduce){.page-loader,.loader-emblem,.loader-track span{animation:none;transition:none}}
+
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 88px
