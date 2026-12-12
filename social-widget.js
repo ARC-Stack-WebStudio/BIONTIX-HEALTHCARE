@@ -3,8 +3,8 @@
 
   // Replace each empty value with the corresponding official profile or chat URL.
   const socialUrls = {
-    linkedin: '',
-    instagram: 'https://www.instagram.com/iam_ashhkhan/',
+    linkedin: 'https://www.linkedin.com/in/biontix-healthcare-undefined-530072456/',
+    instagram: 'https://www.instagram.com/biontix_healthcare_pvt_ltd/',
     whatsapp: 'https://wa.me/919369714449',
     call: 'tel:+919369714449'
   };

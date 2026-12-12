@@ -1,0 +1,12 @@
+{
+  "name": "biontix-healthcare",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Biontix Healthcare static website development server",
+  "scripts": {
+    "start": "live-server --host=localhost --port=3000 --browser=chrome --open=/index.html"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
