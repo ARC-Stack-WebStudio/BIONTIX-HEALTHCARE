@@ -166,6 +166,10 @@ const product = products.find(item => item.id === productId);
 if (product) {
   document.title = `BIONTIX Healthcare | ${product.name}`;
   document.querySelector('meta[name="description"]').setAttribute("content", product.shortDescription);
+  const canonicalLink = document.createElement("link");
+  canonicalLink.rel = "canonical";
+  canonicalLink.href = `https://biontixhealthcare.com/productpage?id=${product.id}`;
+  document.head.appendChild(canonicalLink);
   document.getElementById("breadcrumbName").textContent = product.name;
   document.getElementById("productName").textContent = product.name;
   document.getElementById("shortDescription").innerHTML  = product.shortDescription;
@@ -208,6 +212,10 @@ if (product) {
     document.getElementById("inquiryProduct").value = product.name;
   });
 } else {
+  const robotsMeta = document.createElement("meta");
+  robotsMeta.name = "robots";
+  robotsMeta.content = "noindex, follow";
+  document.head.appendChild(robotsMeta);
   document.getElementById("productContent").hidden = true;
   document.getElementById("notFound").hidden = false;
   document.title = "BIONTIX Healthcare | Product Not Found";

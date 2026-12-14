@@ -6,11 +6,57 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#071d3b">
   <meta name="description"
-    content="BIONTIX Healthcare designs and delivers modular operation theatres, hospital infrastructure, HVAC systems and critical-care solutions across India.">
+    content="BIONTIX Healthcare delivers advanced modular operating theatres, integrated hospital infrastructure, and healthcare solutions engineered for precision, hygiene, safety, and dependable performance.">
   <title>BIONTIX Healthcare | Modular OT &amp; Hospital Infrastructure</title>
   <link rel="canonical" href="https://biontixhealthcare.com/">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BIONTIX Healthcare">
+  <meta property="og:title" content="BIONTIX Healthcare | Modular OT &amp; Hospital Infrastructure">
+  <meta property="og:description"
+    content="BIONTIX Healthcare delivers advanced modular operating theatres, integrated hospital infrastructure, and healthcare solutions engineered for precision, hygiene, safety, and dependable performance.">
+  <meta property="og:url" content="https://biontixhealthcare.com/">
+  <meta property="og:image" content="https://biontixhealthcare.com/assest/Biontix%20Healthcare%20Logo.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="BIONTIX Healthcare | Modular OT &amp; Hospital Infrastructure">
+  <meta name="twitter:description"
+    content="BIONTIX Healthcare delivers advanced modular operating theatres, integrated hospital infrastructure, and healthcare solutions engineered for precision, hygiene, safety, and dependable performance.">
+  <meta name="twitter:image" content="https://biontixhealthcare.com/assest/Biontix%20Healthcare%20Logo.png">
   <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"WebSite","name":"BIONTIX Healthcare","url":"https://biontixhealthcare.com/"}
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://biontixhealthcare.com/#organization",
+          "name": "BIONTIX Healthcare",
+          "url": "https://biontixhealthcare.com/",
+          "logo": "https://biontixhealthcare.com/assest/Biontix%20Healthcare%20Logo.png"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://biontixhealthcare.com/#website",
+          "name": "BIONTIX Healthcare",
+          "url": "https://biontixhealthcare.com/",
+          "publisher": {
+            "@id": "https://biontixhealthcare.com/#organization"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://biontixhealthcare.com/#webpage",
+          "url": "https://biontixhealthcare.com/",
+          "name": "BIONTIX Healthcare | Modular OT & Hospital Infrastructure",
+          "description": "BIONTIX Healthcare delivers advanced modular operating theatres, integrated hospital infrastructure, and healthcare solutions engineered for precision, hygiene, safety, and dependable performance.",
+          "isPartOf": {
+            "@id": "https://biontixhealthcare.com/#website"
+          },
+          "about": {
+            "@id": "https://biontixhealthcare.com/#organization"
+          }
+        }
+      ]
+    }
   </script>
 
   <!-- Website Favicon -->
@@ -29,7 +75,7 @@
   <header>
     <nav class="navbar navbar-expand-lg fixed-top" aria-label="Main navigation">
       <div class="container">
-        <a class="brand" href="index.html" aria-label="BIONTIX home">
+        <a class="brand" href="/" aria-label="BIONTIX home">
           <span class="brand-mark" aria-hidden="true">
             <span>
               <img src="./assest/Biontix Healthcare Logo.png" alt="">
@@ -47,7 +93,7 @@
         </button>
         <div class="collapse navbar-collapse" id="mainNav">
           <ul class="navbar-nav ms-auto align-items-lg-center">
-            <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link active" href="/">Home</a></li>
             <li class="nav-item"><a class="nav-link" href="aboutus.html">About</a></li>
 
             <li class="nav-item"><a class="nav-link" href="product.html">Products</a></li>
@@ -67,6 +113,7 @@
 
           <span class="eyebrow">Healthcare solutions, built with precision</span>
           <h1 id="hero-title">
+            <span class="visually-hidden">BIONTIX Healthcare: </span>
             Manufacturing Smarter Spaces For
             <span>Modular Healthcare.</span>
           </h1>
@@ -407,7 +454,7 @@
   <footer>
     <div class="container">
       <div class="footer-top">
-        <div class="footer-brand"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><span>
+        <div class="footer-brand"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><span>
                 <img src="./assest/Biontix Healthcare Logo.png" alt="">
               </span></span><span>BIONTIX<small>HEALTHCARE
                 INFRASTRUCTURE</small></span></a>
@@ -455,8 +502,10 @@
       document.querySelectorAll('#mainNav .nav-link').forEach(link => link.addEventListener('click', () => { const menu = document.getElementById('mainNav'); if (menu.classList.contains('show') && window.bootstrap) bootstrap.Collapse.getOrCreateInstance(menu).hide() }));
       document.getElementById('year').textContent = new Date().getFullYear();
       const form = document.getElementById('enquiryForm'), status = document.getElementById('formStatus');
-      form.addEventListener('submit', event => { event.preventDefault(); status.textContent = ''; status.className = 'form-status'; const fields = [...form.querySelectorAll('input,select,textarea')]; fields.forEach(field => field.removeAttribute('aria-invalid')); const firstInvalid = fields.find(field => !field.checkValidity()); if (firstInvalid) { firstInvalid.setAttribute('aria-invalid', 'true'); status.textContent = 'Please check the highlighted fields and complete the required information.'; status.classList.add('error'); firstInvalid.focus(); return } status.textContent = 'Thank you. This demo form is ready to connect to a project enquiry service.'; status.classList.add('success'); form.reset() });
-      form.querySelectorAll('input,select,textarea').forEach(field => field.addEventListener('input', () => { if (field.checkValidity()) field.removeAttribute('aria-invalid') }));
+      if (form && status) {
+        form.addEventListener('submit', event => { event.preventDefault(); status.textContent = ''; status.className = 'form-status'; const fields = [...form.querySelectorAll('input,select,textarea')]; fields.forEach(field => field.removeAttribute('aria-invalid')); const firstInvalid = fields.find(field => !field.checkValidity()); if (firstInvalid) { firstInvalid.setAttribute('aria-invalid', 'true'); status.textContent = 'Please check the highlighted fields and complete the required information.'; status.classList.add('error'); firstInvalid.focus(); return } status.textContent = 'Thank you. This demo form is ready to connect to a project enquiry service.'; status.classList.add('success'); form.reset() });
+        form.querySelectorAll('input,select,textarea').forEach(field => field.addEventListener('input', () => { if (field.checkValidity()) field.removeAttribute('aria-invalid') }));
+      }
     })();
   </script>
   <script src="social-widget.js"></script>
